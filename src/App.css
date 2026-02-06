@@ -1,0 +1,100 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Page background */
+body {
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  background: linear-gradient(135deg, #74ebd5, #9face6);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* App container */
+.app-container {
+  background: #caf0f8;
+  width: 360px;
+  margin: 80px auto;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+}
+
+/* Heading */
+.app-container h1 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Input */
+.app-container input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+/* Button */
+.app-container button {
+  width: 100%;
+  padding: 10px;
+  background: #00b4d8;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.app-container button:hover {
+  background: #3b55d9;
+}
+
+/* Error message */
+.error {
+  margin-top: 10px;
+  color: #e53935;
+  font-size: 14px;
+}
+
+/* Weather result */
+.weather-box {
+  margin-top: 20px;
+  background: #90e0ef;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+.weather-box h2 {
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.weather-box p {
+  margin: 6px 0;
+  color: #555;
+  font-size: 14px;
+}
+.footer {
+  margin-top: 40px;
+  padding: 15px;
+  background-color: #1e293b;
+  color: #f1f5f9;
+  text-align: center;
+  border-radius: 10px;
+  font-size: 14px;
+}
+
